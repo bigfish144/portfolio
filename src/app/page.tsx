@@ -20,8 +20,7 @@ export default function HomePage() {
             Interactive Designer & Developer
           </p>
           <h1 className="text-6xl md:text-8xl font-medium leading-none tracking-tight mb-8">
-            {/* Replace with your name */}
-            Your Name
+            Wu Danni
           </h1>
           <p className="text-lg md:text-xl text-white/50 max-w-xl leading-relaxed mb-12">
             {/* Replace with your tagline */}

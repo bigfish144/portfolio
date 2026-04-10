@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Your Name — Designer & Developer",
+  title: "Wu Danni — Designer & Developer",
   description:
     "Portfolio of interactive installations, UI/UX, frontend & motion, and web/app projects.",
 };
@@ -34,7 +34,7 @@ export default function RootLayout({
         <main>{children}</main>
         <footer className="border-t border-white/10 px-6 py-6 flex items-center justify-between">
           <span className="font-mono text-xs text-white/30 tracking-widest uppercase">
-            © 2024 Your Name
+            © 2024 Wu Danni
           </span>
           <span className="font-mono text-xs text-white/20 tracking-widest uppercase">
             Built with Next.js

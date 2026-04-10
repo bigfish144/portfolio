@@ -18,8 +18,7 @@ export default function Nav() {
         href="/"
         className="font-mono text-sm tracking-widest uppercase text-white hover:opacity-60 transition-opacity"
       >
-        {/* Replace with your name */}
-        Your Name
+        Wu Danni
       </Link>
       <nav className="flex items-center gap-8">
         {navLinks.map((link) => (

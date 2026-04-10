@@ -21,7 +21,7 @@ export default function AboutPage() {
             About
           </p>
           <h1 className="text-5xl md:text-7xl font-medium leading-none tracking-tight mb-16">
-            Your Name
+          Wu Danni
           </h1>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
             <div className="space-y-4">
